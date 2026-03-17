@@ -1,1 +1,0 @@
-avrdude -c arduino -P ch340 -b 115200 -p atmega328p -U flash:w:main.hex
